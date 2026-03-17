@@ -1,0 +1,23 @@
+export const helpers = [
+  { name: 'Nadim Hasan', age: 15, photourl: '/staff/helper/1.jpg', skill: 41, honesty: 62, salaryDemand: 80 },
+  { name: 'Sohel Rana', age: 16, photourl: '/staff/helper/2.jpg', skill: 48, honesty: 60, salaryDemand: 87 },
+  { name: 'Rakibul Islam', age: 51, photourl: '/staff/helper/3.jpg', skill: 54, honesty: 59, salaryDemand: 95 },
+  { name: 'Mithun Das', age: 49, photourl: '/staff/helper/4.jpg', skill: 50, honesty: 68, salaryDemand: 101 },
+  { name: 'Bashar Hossain', age: 53, photourl: '/staff/helper/5.jpg', skill: 53, honesty: 70, salaryDemand: 108 },
+  { name: 'Nirob Ahmed', age: 52, photourl: '/staff/helper/6.jpg', skill: 76, honesty: 52, salaryDemand: 119 },
+  { name: 'Ratul Karim', age: 44, photourl: '/staff/helper/7.jpg', skill: 59, honesty: 74, salaryDemand: 126 },
+  { name: 'Jisan Mahmud', age: 48, photourl: '/staff/helper/8.jpg', skill: 62, honesty: 76, salaryDemand: 132 },
+  { name: 'Mamun Khan', age: 29, photourl: '/staff/helper/9.jpg', skill: 75, honesty: 68, salaryDemand: 140 },
+  { name: 'Sharif Uddin', age: 44, photourl: '/staff/helper/10.jpg', skill: 68, honesty: 79, salaryDemand: 148 },
+  { name: 'Emon Saha', age: 24, photourl: '/staff/helper/11.jpg', skill: 71, honesty: 81, salaryDemand: 156 },
+  { name: 'Nazmul Haq', age: 29, photourl: '/staff/helper/12.jpg', skill: 74, honesty: 84, salaryDemand: 167 },
+  { name: 'Parvez Miah', age: 39, photourl: '/staff/helper/13.jpg', skill: 67, honesty: 96, salaryDemand: 185 },
+  { name: 'Sajib Roy', age: 19, photourl: '/staff/helper/14.jpg', skill: 80, honesty: 88, salaryDemand: 221 },
+  { name: 'Alamgir Kabir', age: 16, photourl: '/staff/helper/15.jpg', skill: 80, honesty: 93, salaryDemand: 244 },
+  { name: 'Rony Biswas', age: 23, photourl: '/staff/helper/16.jpg', skill: 96, honesty: 82, salaryDemand: 291 },
+  { name: 'Juel Hossain', age: 26, photourl: '/staff/helper/17.jpg', skill: 90, honesty: 93, salaryDemand: 321 },
+  { name: 'Shuvo Ahmed', age: 42, photourl: '/staff/helper/18.jpg', skill: 90, honesty: 98, salaryDemand: 377 },
+  { name: 'Shimul Reza', age: 51, photourl: '/staff/helper/19.jpg', skill: 95, honesty: 97, salaryDemand: 460 },
+  { name: 'Arafat Islam', age: 39, photourl: '/staff/helper/20.jpg', skill: 99, honesty: 99, salaryDemand: 500 },
+]
+export default helpers
